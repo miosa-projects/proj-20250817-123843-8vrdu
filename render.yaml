@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: proj-20250817-123843-8vrdu
+    runtime: node
+    repo: https://github.com/OWNER/REPO
+    branch: main
+    region: oregon
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
